@@ -1,12 +1,18 @@
-# React + Vite
+Atividade Pontuada
+Componente de Cadastro de Jogadores com React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Objetivo:
+Crie um componente React para cadastrar jogadores de futebol. A interface, que será um formulário e uma lista, deve ser estilizada com o CSS fornecido.
 
-Currently, two official plugins are available:
+Instruções:
+Crie o Componente: desenvolva um componente React usando hooks de estado (useState) para gerenciar o nome, o número da camisa e a lista de jogadores.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Estrutura JSX e Lógica:
+Dentro do componente, monte o formulário e a lista (<ul>). Use as classes CSS do código.
+Mapeie o estado da lista para renderizar dinamicamente os jogadores.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Crie uma função para o envio do formulário (adicionarJogador).
+Ela deve:
+Validar se os campos estão preenchidos.
+Se estiverem, adicionar o novo jogador ao estado da lista.
+Limpar os campos do formulário para o próximo cadastro.
