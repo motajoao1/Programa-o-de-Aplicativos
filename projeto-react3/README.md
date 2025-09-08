@@ -1,5 +1,4 @@
-Atividade Pontuada
-Componente de Cadastro de Jogadores com React
+Atividade Pontuada - Componente de Cadastro de Jogadores com React
 
 Objetivo:
 Crie um componente React para cadastrar jogadores de futebol. A interface, que será um formulário e uma lista, deve ser estilizada com o CSS fornecido.
